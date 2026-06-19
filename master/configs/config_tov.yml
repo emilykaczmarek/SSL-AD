@@ -1,0 +1,15 @@
+model:
+  max_epochs: 200
+
+data:
+  csv_file: "./data/pretrain.csv"   # CSV of patients with their longitudinal scans
+  batch_size: 8
+  num_workers: 6
+  collate: 4                        # Sequences are zero-padded along the time axis to this length
+
+optim:
+  lr: 0.001
+  weight_decay: 0.00005
+
+logger:
+  save_dir: "./checkpoints/tov"     # Where latest.pth and epoch snapshots are written

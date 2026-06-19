@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / outputs
+*.log
+logs/
+runs/
+outputs/
+lightning_logs/
+wandb/
+slurm-*.out
+slurm-*.err
+
+# Model checkpoints / data
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.npz
+*.npy
+*.nii
+*.nii.gz
+
+# Local data and CSVs (each user provides their own)
+data/
+checkpoints/
+csvs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated test_data artifacts — keep only generate.py + test_config_*.yml
+master/test_data/scans/
+master/test_data/masks/
+master/test_data/checkpoints/
+master/test_data/downstream_runs/
+master/test_data/*.csv

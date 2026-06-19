@@ -1,0 +1,14 @@
+model:
+  max_epochs: 2000
+
+data:
+  csv_file: "./data/pretrain.csv"   # CSV of patients with their longitudinal scans
+  batch_size: 6
+  num_workers: 4
+
+optim:
+  lr: 0.001
+  weight_decay: 0.00005
+
+logger:
+  save_dir: "./checkpoints/topc"    # Where latest.pth and epoch snapshots are written

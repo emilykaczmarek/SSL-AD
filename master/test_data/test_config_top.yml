@@ -1,0 +1,14 @@
+model:
+  max_epochs: 1
+
+data:
+  csv_file: "./test_data/pretrain.csv"
+  batch_size: 4
+  num_workers: 0
+
+optim:
+  lr: 0.001
+  weight_decay: 0.00005
+
+logger:
+  save_dir: "./test_data/checkpoints/top"
